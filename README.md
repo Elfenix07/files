@@ -1,2 +1,2 @@
 # files
-#Denle en codigo y despues en descargar el zip
+#Descargar solo el zip
